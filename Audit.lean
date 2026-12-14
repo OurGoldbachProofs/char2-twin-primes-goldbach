@@ -1,0 +1,18 @@
+import Results
+
+set_option pp.universes false
+
+#check Char2TwinPrimesGoldbach.uniform_twin_primes_and_equal_degree_goldbach
+#check Char2TwinPrimesGoldbach.uniform_strong_binary_goldbach
+#check Char2TwinPrimesGoldbach.uniform_strong_binary_goldbach_existence
+#check Char2TwinPrimesGoldbach.strong_goldbach_f2t_endpoint
+
+#print axioms Char2TwinPrimesGoldbach.uniform_twin_primes_and_equal_degree_goldbach
+#print axioms SuperPolyChar2.Part63.S94Splice.signedBox_actual
+#print axioms SuperPolyChar2.Part63.S94Endpoint.even_moving_pairs_and_density
+#print axioms Char2TwinPrimesGoldbach.uniform_strong_binary_goldbach
+#print axioms Char2TwinPrimesGoldbach.uniform_strong_binary_goldbach_existence
+#print axioms Char2TwinPrimesGoldbach.strong_goldbach_f2t_endpoint
+#print axioms SuperPolyChar2.Part64.even_strong_goldbach_asymptotic
+#print axioms SuperPolyChar2.Part64.eventually_witnesses_of_uniformLimit
+#print axioms strong_goldbach_f2t

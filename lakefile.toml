@@ -1,0 +1,55 @@
+name = "char2_twin_primes_goldbach"
+version = "1.0.0"
+defaultTargets = ["Results", "Audit"]
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "Char2Chowla"
+git = "https://github.com/CappuChira/fq-char2-full-chowla-collapse.git"
+rev = "14025b636c5397ba9719350473e1b0e2361b17de"
+subDir = "lean"
+
+[[lean_lib]]
+name = "HayesCharacters"
+srcDir = "lean/vendor/hayes-436"
+globs = ["HayesCharacters.+"]
+[lean_lib.leanOptions]
+autoImplicit = true
+relaxedAutoImplicit = true
+linter.style.haveILetI = false
+linter.unusedSectionVars = false
+linter.unnecessarySeqFocus = false
+linter.unnecessarySimpa = false
+linter.unusedSimpArgs = false
+linter.unusedVariables = false
+linter.unusedTactic = false
+linter.unreachableTactic = false
+warn.classDefReducibility = false
+
+[[lean_lib]]
+name = "TowerPort"
+srcDir = "lean/vendor/hayes-436"
+globs = ["TowerPort.+"]
+
+[[lean_lib]]
+name = "SuperPolyChar2"
+srcDir = "lean"
+globs = ["SuperPolyChar2.+"]
+
+[[lean_lib]]
+name = "Results"
+roots = ["Results"]
+
+[[lean_lib]]
+name = "Audit"
+roots = ["Audit"]

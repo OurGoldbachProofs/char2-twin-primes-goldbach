@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "repository": "OurGoldbachProofs/char2-twin-primes-goldbach",
+  "verified_at_utc": "2026-12-14T09:23:38Z",
+  "upstream_lean_commit": "a30479067bcb4ef9df61cb7a8c37719f30346801",
+  "upstream_release": "https://github.com/429349613/fq-char2-superpoly-chowla/releases/tag/v1.0.0",
+  "environment": {
+    "os": "Windows",
+    "lean_toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "char2_chowla_rev": "14025b636c5397ba9719350473e1b0e2361b17de"
+  },
+  "cache_and_source_scope": {
+    "reused_precompiled_packages": ["mathlib", "Char2Chowla"],
+    "compiled_from_source": [
+      "HayesCharacters (lean/vendor/hayes-436)",
+      "TowerPort (lean/vendor/hayes-436)",
+      "SuperPolyChar2 (430 minimal transitive modules)",
+      "Results.lean",
+      "Audit.lean"
+    ],
+    "total_local_lean_files": 457,
+    "total_local_lean_lines": 115020
+  },
+  "commands": [
+    {
+      "command": "lake --wfail build HayesCharacters TowerPort && lake --wfail build Results Audit",
+      "exit_code": 0,
+      "total_jobs": 19268,
+      "warnings": 0,
+      "errors": 0
+    },
+    {
+      "command": "lake env lean Audit.lean",
+      "exit_code": 0,
+      "audited_declarations": 9,
+      "non_standard_axioms": 0
+    }
+  ],
+  "audited_endpoints": [
+    {
+      "declaration": "Char2TwinPrimesGoldbach.uniform_twin_primes_and_equal_degree_goldbach",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "SuperPolyChar2.Part63.S94Splice.signedBox_actual",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "SuperPolyChar2.Part63.S94Endpoint.even_moving_pairs_and_density",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "Char2TwinPrimesGoldbach.uniform_strong_binary_goldbach",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "Char2TwinPrimesGoldbach.uniform_strong_binary_goldbach_existence",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "Char2TwinPrimesGoldbach.strong_goldbach_f2t_endpoint",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "SuperPolyChar2.Part64.even_strong_goldbach_asymptotic",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "SuperPolyChar2.Part64.eventually_witnesses_of_uniformLimit",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    },
+    {
+      "declaration": "strong_goldbach_f2t",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"]
+    }
+  ]
+}

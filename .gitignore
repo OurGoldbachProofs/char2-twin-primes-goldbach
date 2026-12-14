@@ -1,0 +1,14 @@
+.lake/
+*.olean
+*.ilean
+*.c
+*.o
+*.log
+*.aux
+*.bbl
+*.blg
+*.out
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

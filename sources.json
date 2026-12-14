@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "repository": "OurGoldbachProofs/char2-twin-primes-goldbach",
+  "extracted_from": {
+    "repository": "429349613/fq-char2-superpoly-chowla",
+    "url": "https://github.com/429349613/fq-char2-superpoly-chowla",
+    "release_tag": "v1.0.0",
+    "release_commit": "8002898",
+    "lean_verification_commit": "a30479067bcb4ef9df61cb7a8c37719f30346801",
+    "concept_doi": "10.5281/zenodo.25012626",
+    "license": "MIT"
+  },
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Char2Chowla",
+      "url": "https://github.com/CappuChira/fq-char2-full-chowla-collapse.git",
+      "subDir": "lean",
+      "rev": "14025b636c5397ba9719350473e1b0e2361b17de",
+      "license": "MIT"
+    },
+    {
+      "name": "hayes-characters-square-root-bound",
+      "url": "https://github.com/ryzfsu/hayes-characters-square-root-bound",
+      "rev": "41ed23dbe570583c4152585598e7f11bce595778",
+      "local_path": "lean/vendor/hayes-436",
+      "license": "Apache-2.0"
+    }
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "counts": {
+    "superpoly_modules": 430,
+    "vendored_hayes_files": 25,
+    "top_level_files": 2,
+    "total_lean_files": 457,
+    "total_lean_lines": 115020
+  }
+}

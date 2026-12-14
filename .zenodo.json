@@ -1,0 +1,29 @@
+{
+  "title": "Uniform twin primes and Goldbach's conjecture over F_q[T] in characteristic two (Lean 4)",
+  "description": "Minimal transitive Lean 4.36 extraction and companion bilingual manuscript proving the uniform Hardy-Littlewood twin-prime asymptotic and the uniform strong binary Goldbach asymptotic over every fixed finite field of characteristic two.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Du, Changlong",
+      "affiliation": "Independent Researcher",
+      "orcid": "0000-0002-2506-2270"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "number theory",
+    "function fields",
+    "characteristic two",
+    "twin primes",
+    "Goldbach conjecture"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25012626",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}

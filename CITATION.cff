@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Uniform twin primes and Goldbach's conjecture over F_q[T] in characteristic two (Lean 4)"
+message: "If you use this Lean 4 formalization or manuscript, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/OurGoldbachProofs/char2-twin-primes-goldbach"
+url: "https://github.com/429349613/fq-char2-superpoly-chowla/releases/tag/v1.0.0"
+doi: "10.5281/zenodo.25012626"
+authors:
+  - family-names: Du
+    given-names: Changlong
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0000-0002-2506-2270"
+license: MIT
+keywords:
+  - Lean 4
+  - characteristic 2
+  - finite fields
+  - function fields
+  - twin primes
+  - binary Goldbach problem
+  - formal verification
