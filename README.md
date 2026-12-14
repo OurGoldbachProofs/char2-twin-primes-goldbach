@@ -8,10 +8,10 @@ This repository is a minimal transitive Lean 4.36 extraction of two unconditiona
 
 | 结果 / Result | 范围与假设 / Scope and assumptions | 状态与证据 / Status and evidence |
 | --- | --- | --- |
-| 一致孪生素数与等次哥德巴赫渐近公式：$\lim_{n\to\infty}\sup_{h\in\mathcal{J}_n(K)}\left|\frac{n^2 N_n(K;h)}{|K|^n\mathfrak{S}_K(h)}-1\right|=0$ | 固定特征二有限域 $K$（$|K|=2^a\ge 2$）；$h\neq 0$、$\deg h < n$；当 $|K|=2$ 时要求 $T(T+1)\mid h$，$|K|\ge 4$ 无局部限制；定性极限，无额外解析假设 | Lean 4.36 已验证：[Results.lean](Results.lean) (`uniform_twin_primes_and_equal_degree_goldbach`) · [Audit.lean](Audit.lean) · 论文第 1–8 节 [papers/main.pdf](papers/main.pdf) |
-| 一致强二元哥德巴赫渐近公式：$\lim_{n\to\infty}\sup_{H\in\mathcal{H}_n(K)}\left|\frac{n(n-1)G_n(K;H)}{|K|^{n-1}\mathfrak{S}_K(H)}-1\right|=0$ | 固定特征二有限域 $K$（$|K|=2^a\ge 2$）；首一 $H$、$\deg H = n$；当 $|K|=2$ 时要求 $T(T+1)\mid H$，$|K|\ge 4$ 无局部限制；计首一不可约对 $(P,Q)\in\mathcal{P}_n\times\mathcal{P}_{n-1}$ 满足 $P+Q=H$；无额外解析假设 | Lean 4.36 已验证：[Results.lean](Results.lean) (`uniform_strong_binary_goldbach`) · [Audit.lean](Audit.lean) · 论文第 9 节 [papers/main.pdf](papers/main.pdf) |
-| 一致存在性阈值与二元域强哥德巴赫存在性 | 对每个固定特征二 $K$ 存在与目标无关的阈值 $n_{\ast}(K)$；特别地对 $\mathbb{F}_2[T]$，所有次数 $\ge N_0$ 且被 $X^2+X$ 整除的 $F$ 均可表为不可约 $P+Q$（$\deg P = \deg F > \deg Q$）；阈值非有效 | Lean 4.36 已验证：[Results.lean](Results.lean) (`uniform_strong_binary_goldbach_existence`, `strong_goldbach_f2t_endpoint`) · [Audit.lean](Audit.lean) · 论文推论 1.5 |
-| 特征无关光滑领圈归约 | 任意固定素数幂 $q\ge 2$（不论奇偶），仅依赖曲线上的 Weil Riemann 猜想与一维 Kloosterman 界，将两点素数渐近归约至次数 $\le (\frac{1}{2}-\delta)n$ 的紧带号箱（含领圈衰减指数 $\frac{3}{2}-\sqrt{2}$） | 纸面证明覆盖全部固定奇偶 $q\ge 2$（论文定理 1.3、命题 9.1）；特征二情形已完整嵌入 Lean `Part63` 与 `Part64` |
+| 一致孪生素数与等次哥德巴赫渐近公式：$\lim_{n\to\infty}\sup_{h\in\mathcal{J}_n(K)}\left|\frac{n^2 N_n(K;h)}{|K|^n\mathfrak{S}_K(h)}-1\right|=0$ | 固定特征二有限域 $K$（$|K|=2^a\ge 2$）；$h\neq 0$、$\deg h < n$；当 $|K|=2$ 时要求 $T(T+1)\mid h$，$|K|\ge 4$ 无局部限制；定性极限，无额外解析假设 | Lean 4.36 已验证：[Results.lean](Results.lean) (`uniform_twin_primes_and_equal_degree_goldbach`) · [Audit.lean](Audit.lean) |
+| 一致强二元哥德巴赫渐近公式：$\lim_{n\to\infty}\sup_{H\in\mathcal{H}_n(K)}\left|\frac{n(n-1)G_n(K;H)}{|K|^{n-1}\mathfrak{S}_K(H)}-1\right|=0$ | 固定特征二有限域 $K$（$|K|=2^a\ge 2$）；首一 $H$、$\deg H = n$；当 $|K|=2$ 时要求 $T(T+1)\mid H$，$|K|\ge 4$ 无局部限制；计首一不可约对 $(P,Q)\in\mathcal{P}_n\times\mathcal{P}_{n-1}$ 满足 $P+Q=H$；无额外解析假设 | Lean 4.36 已验证：[Results.lean](Results.lean) (`uniform_strong_binary_goldbach`) · [Audit.lean](Audit.lean) |
+| 一致存在性阈值与二元域强哥德巴赫存在性 | 对每个固定特征二 $K$ 存在与目标无关的阈值 $n_{\ast}(K)$；特别地对 $\mathbb{F}_2[T]$，所有次数 $\ge N_0$ 且被 $X^2+X$ 整除的 $F$ 均可表为不可约 $P+Q$（$\deg P = \deg F > \deg Q$）；阈值非有效 | Lean 4.36 已验证：[Results.lean](Results.lean) (`uniform_strong_binary_goldbach_existence`, `strong_goldbach_f2t_endpoint`) · [Audit.lean](Audit.lean) |
+| 特征无关光滑领圈归约 | 任意固定素数幂 $q\ge 2$（不论奇偶），仅依赖曲线上的 Weil Riemann 猜想与一维 Kloosterman 界，将两点素数渐近归约至次数 $\le (\frac{1}{2}-\delta)n$ 的紧带号箱（含领圈衰减指数 $\frac{3}{2}-\sqrt{2}$） | 特征二情形已完整嵌入 Lean `Part63` 与 `Part64`；一般固定 $q\ge 2$ 论证见随附手稿 |
 
 ## 研究背景与证明方法 / Context and proof method
 
@@ -58,11 +58,7 @@ lake env lean Audit.lean
 | 上游 `429349613/fq-char2-superpoly-chowla` 推送 `main` 并发布 `v1.0.0` Release | `@429349613`（Changlong Du），提交 `8002898` / `5d57d04`，[Release `v1.0.0`](https://github.com/429349613/fq-char2-superpoly-chowla/releases/tag/v1.0.0) | 2026-12-14 08:56 UTC（GitHub 公开推送与 Release 发布） |
 | 最小传递依赖抽取、独立源码重编验证与 `OurGoldbachProofs` 仓发布 | `@429349613`（Changlong Du），`Results.lean` / `Audit.lean`（19,268 项任务通过） | 2026-12-14 09:23 UTC（独立抽取仓源码构建与 `Audit.lean` 通过） |
 
-## 论文、引用与许可证 / Paper, citation, and license
+## 来源、引用与许可证 / Provenance, citation, and license
 
-- **随附论文（保留既有个人作者署名 `Changlong Du`，遵循组织规范中尊重已有论文署名的原则）**：
-  - 英文版（60 页）：[`papers/main.pdf`](papers/main.pdf) · [`papers/main.tex`](papers/main.tex)
-  - 中文版（54 页）：[`papers/main_zh.pdf`](papers/main_zh.pdf) · [`papers/main_zh.tex`](papers/main_zh.tex)
-  - 参考文献与声明对应表：[`papers/refs.bib`](papers/refs.bib) · [`papers/claim_ledger.md`](papers/claim_ledger.md)
-- **上游仓与归档**：[`429349613/fq-char2-superpoly-chowla`](https://github.com/429349613/fq-char2-superpoly-chowla)（Release `v1.0.0`，Zenodo 概念 DOI [`10.5281/zenodo.25012626`](https://doi.org/10.5281/zenodo.25012626)）。推荐引用元数据见 [`CITATION.cff`](CITATION.cff) 与 [`.zenodo.json`](.zenodo.json)。
+- **上游仓与归档**：[`429349613/fq-char2-superpoly-chowla`](https://github.com/429349613/fq-char2-superpoly-chowla)（Release `v1.0.0`，Zenodo 概念 DOI [`10.5281/zenodo.25012626`](https://doi.org/10.5281/zenodo.25012626)）。推荐引用元数据见 [`CITATION.cff`](CITATION.cff) 与 [`.zenodo.json`](.zenodo.json)；随附手稿源码存于 [`papers/`](papers/)（作者署名 `Changlong Du`）。
 - **许可证与第三方来源**：本仓库主体代码采用 [MIT 许可证](LICENSE)（Copyright (c) 2026 Changlong Du）。上游依赖 `Char2Chowla` 采用 MIT 许可证；本地适配的 `lean/vendor/hayes-436/` 与 Mathlib4 采用 [Apache-2.0 许可证](LICENSES/Apache-2.0.txt)。详见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)、[`SOURCES.md`](SOURCES.md) 与 [`CREDITS.md`](CREDITS.md)。
